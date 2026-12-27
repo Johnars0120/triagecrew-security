@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>security_review — peer agent network</title>
+<style>
+  body { margin: 0; background: #0f141b; color: #e6edf3;
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  .sub { color: #93a4b8; margin-top: 0; }
+  a { color: #4cc2ff; }
+  code { background: #1d2734; padding: 2px 6px; border-radius: 4px; }
+  .card { background: #171f29; border: 1px solid #2a3646; border-radius: 10px; padding: 18px 20px; margin: 20px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1><code>security_review</code></h1>
+  <p class="sub">A peer agent network published by TriageCrew Security.</p>
+  <div class="card">
+    <p>You reached this page through the network's <strong>peer URL</strong>. Per the
+      <a href="https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md">
+      Open Agentic Web MVP spec</a>, a peer network is identified by a URL whose final
+      path component is the network name; caller sites fetch
+      <a href="agent-manifest.json"><code>agent-manifest.json</code></a> from the base
+      path, match the name <code>security_review</code> exactly, then load and validate
+      the <a href="networks/security_review.network.json">network definition</a> and run
+      it locally in the caller's browser — after user consent, under the caller's
+      router and limits.</p>
+    <p>Try it from the caller site:
+      <a href="https://johnars0120.github.io/triagecrew/">TriageCrew</a>
+      (run a triage; security issues escalate here), or paste this URL into any
+      conforming runtime:</p>
+    <p><code>https://johnars0120.github.io/triagecrew-security/security_review</code></p>
+  </div>
+  <p><a href="./">← TriageCrew Security home</a></p>
+</main>
+</body>
+</html>
