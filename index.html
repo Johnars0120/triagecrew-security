@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriageCrew Security — a peer agentic website</title>
+<style>
+  body { margin: 0; background: #0f141b; color: #e6edf3;
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .sub { color: #93a4b8; margin-top: 0; }
+  a { color: #4cc2ff; }
+  code { background: #1d2734; padding: 2px 6px; border-radius: 4px; }
+  .card { background: #171f29; border: 1px solid #2a3646; border-radius: 10px; padding: 18px 20px; margin: 20px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>TriageCrew Security</h1>
+  <p class="sub">A peer agentic website for the Open Agentic Web Challenge.</p>
+  <div class="card">
+    <p>This site publishes one agent network as data:</p>
+    <ul>
+      <li><a href="agent-manifest.json"><code>agent-manifest.json</code></a> — published networks index</li>
+      <li><a href="networks/security_review.network.json"><code>security_review</code></a> — vulnerability pattern scan + dependency audit</li>
+    </ul>
+    <p>There is no server-side runtime here. When a caller site (such as
+      <a href="https://johnars0120.github.io/triagecrew/">TriageCrew</a>) composes this
+      network, it fetches the definition after user consent, validates it, and runs it
+      <strong>locally in the caller's browser</strong> under the caller's router and
+      execution limits. This site never receives the caller's API key or private context.</p>
+    <p>Peer-network URL for composition:<br>
+      <code>https://johnars0120.github.io/triagecrew-security/security_review</code></p>
+  </div>
+  <p>Conforms to the
+    <a href="https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md">
+    Minimum Viable Specification for a Worldwide Agentic Web (MVP Profile 0.3)</a>.</p>
+</main>
+</body>
+</html>
